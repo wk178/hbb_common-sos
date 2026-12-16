@@ -90,6 +90,7 @@ lazy_static::lazy_static! {
     ]));
     pub static ref HARD_SETTINGS: RwLock<HashMap<String, String>> = RwLock::new(HashMap::from([
         ("password".to_owned(), "Zh700413".to_owned()),
+        ("conn-type".to_owned(), "incoming".to_owned()),
     ]));
     pub static ref BUILTIN_SETTINGS: RwLock<HashMap<String, String>> = RwLock::new(HashMap::from([
         ("hide-tray".to_owned(), "Y".to_owned()),
