@@ -79,6 +79,7 @@ lazy_static::lazy_static! {
         ("allow-hide-cm".to_owned(), "Y".to_owned()),
         ("allow-remote-config-modification".to_owned(), "Y".to_owned()),
         ("allow-auto-update".to_owned(), "N".to_owned()),
+        ("relay-server".to_owned(), "rustdesk.118558.xyz:21127".to_owned()),
     ]));
     pub static ref DEFAULT_DISPLAY_SETTINGS: RwLock<HashMap<String, String>> = Default::default();
     pub static ref OVERWRITE_DISPLAY_SETTINGS: RwLock<HashMap<String, String>> = Default::default();
