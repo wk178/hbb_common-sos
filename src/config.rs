@@ -76,6 +76,7 @@ lazy_static::lazy_static! {
     pub static ref OVERWRITE_SETTINGS: RwLock<HashMap<String, String>> = RwLock::new(HashMap::from([
         ("allow-hide-cm".to_owned(), "N".to_owned()),
         ("allow-auto-update".to_owned(), "N".to_owned()),
+        ("allow-remote-config-modification".to_owned(), "Y".to_owned()),
         ("custom-rendezvous-server".to_owned(), "rustdesk.118558.xyz".to_owned()),
         ("relay-server".to_owned(), "rustdesk.118558.xyz:21127".to_owned()),
         ("api-server".to_owned(), "https://rustdesk.118558.xyz".to_owned()),
