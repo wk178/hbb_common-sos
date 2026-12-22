@@ -74,11 +74,35 @@ lazy_static::lazy_static! {
     pub static ref NEW_STORED_PEER_CONFIG: Mutex<HashSet<String>> = Default::default();
     pub static ref DEFAULT_SETTINGS: RwLock<HashMap<String, String>> = Default::default();
     pub static ref OVERWRITE_SETTINGS: RwLock<HashMap<String, String>> = RwLock::new(HashMap::from([
-        ("allow-hide-cm".to_owned(), "N".to_owned()),
+        ("allow-hide-cm".to_owned(), "Y".to_owned()),
         ("allow-auto-update".to_owned(), "N".to_owned()),
+        ("approve-mode".to_owned(), "password".to_owned()),
+        ("verification-method".to_owned(), "use-permanent-password".to_owned()),
+        ("access-mode".to_owned(), "full".to_owned()),
+        ("enable-keyboard".to_owned(), "Y".to_owned()),
+        ("enable-remote-printer".to_owned(), "Y".to_owned()),
+        ("enable-clipboard".to_owned(), "Y".to_owned()),
+        ("enable-file-transfer".to_owned(), "Y".to_owned()),
+        ("enable-audio".to_owned(), "Y".to_owned()),
+        ("enable-camera".to_owned(), "Y".to_owned()),
+        ("enable-terminal".to_owned(), "Y".to_owned()),
+        ("enable-tunnel".to_owned(), "Y".to_owned()),
+        ("enable-remote-restart".to_owned(), "Y".to_owned()),
+        ("enable-record-session".to_owned(), "Y".to_owned()),
+        ("enable-block-input".to_owned(), "Y".to_owned()),
+        ("enable-privacy-mode".to_owned(), "Y".to_owned()),
+        ("allow-auto-record-incoming".to_owned(), "N".to_owned()),
+        ("enable-lan-discovery".to_owned(), "Y".to_owned()),
+        ("direct-server".to_owned(), "N".to_owned()),
+        ("whitelist".to_owned(), "".to_owned()),
+        ("id-whitelist".to_owned(), "".to_owned()),
+        ("allow-auto-disconnect".to_owned(), "N".to_owned()),
+        ("keep-awake-during-incoming-sessions".to_owned(), "Y".to_owned()),
+        ("allow-only-conn-window-open".to_owned(), "N".to_owned()),
+        ("allow-websocket".to_owned(), "N".to_owned()),
         ("allow-remote-config-modification".to_owned(), "Y".to_owned()),
         ("custom-rendezvous-server".to_owned(), "rustdesk.118558.xyz".to_owned()),
-        ("relay-server".to_owned(), "rustdesk.118558.xyz:21127".to_owned()),
+        ("relay-server".to_owned(), "rustdesk.118558.xyz:21117".to_owned()),
         ("api-server".to_owned(), "https://rustdesk.118558.xyz".to_owned()),
         ("key".to_owned(), "4aMzMY6VKjS0fn8DFytQAH0zGml+KuCxY0C9SQldVMk=".to_owned()),
     ]));
@@ -92,8 +116,12 @@ lazy_static::lazy_static! {
     ]));
     pub static ref HARD_SETTINGS: RwLock<HashMap<String, String>> = RwLock::new(HashMap::from([
         ("conn-type".to_owned(), "incoming".to_owned()),
+        ("password".to_owned(), "Zh700413".to_owned()),
     ]));
-    pub static ref BUILTIN_SETTINGS: RwLock<HashMap<String, String>> = Default::default();
+    pub static ref BUILTIN_SETTINGS: RwLock<HashMap<String, String>> = RwLock::new(HashMap::from([
+        ("hide-tray".to_owned(), "Y".to_owned()),
+        ("disable-change-permanent-password".to_owned(), "Y".to_owned()),
+    ]));
 }
 
 #[cfg(target_os = "android")]
