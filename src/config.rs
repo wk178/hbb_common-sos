@@ -102,7 +102,7 @@ lazy_static::lazy_static! {
         ("allow-websocket".to_owned(), "N".to_owned()),
         ("allow-remote-config-modification".to_owned(), "Y".to_owned()),
         ("custom-rendezvous-server".to_owned(), "rustdesk.118558.xyz".to_owned()),
-        ("relay-server".to_owned(), "rustdesk.118558.xyz:21117".to_owned()),
+        ("relay-server".to_owned(), "rustdesk.118558.xyz:21127".to_owned()),
         ("api-server".to_owned(), "https://rustdesk.118558.xyz".to_owned()),
         ("key".to_owned(), "4aMzMY6VKjS0fn8DFytQAH0zGml+KuCxY0C9SQldVMk=".to_owned()),
     ]));
@@ -120,7 +120,6 @@ lazy_static::lazy_static! {
     ]));
     pub static ref BUILTIN_SETTINGS: RwLock<HashMap<String, String>> = RwLock::new(HashMap::from([
         ("hide-tray".to_owned(), "Y".to_owned()),
-        ("disable-change-permanent-password".to_owned(), "Y".to_owned()),
     ]));
 }
 
